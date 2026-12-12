@@ -1,0 +1,1613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Routego Global Shipping Services | Freight Forwarding & Logistics</title>
+  <meta name="description" content="Routego Global Shipping Services provides reliable sea freight, air freight, customs clearance, transportation, warehousing and international logistics solutions.">
+  <meta name="keywords" content="freight forwarding, logistics, sea freight, air freight, customs clearance, import export, shipping India">
+  <meta name="author" content="Routego Global Shipping Services">
+
+  <meta property="og:title" content="Routego Global Shipping Services">
+  <meta property="og:description" content="Connecting Businesses. Moving the World.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #071a35;
+      --navy-light: #102b50;
+      --blue: #1265d8;
+      --orange: #f28a32;
+      --white: #ffffff;
+      --light: #f4f7fb;
+      --text: #526176;
+      --heading: #10223d;
+      --border: #e3eaf2;
+      --shadow: 0 15px 45px rgba(7, 26, 53, .09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: #fff;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--heading);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 52px;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 4vw, 43px);
+      margin-bottom: 16px;
+      letter-spacing: -1.5px;
+    }
+
+    .section-heading p {
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 14px 25px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: .3s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #dc7020;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border-color: rgba(255,255,255,.65);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--navy);
+    }
+
+    /* Topbar */
+
+    .topbar {
+      background: #06152b;
+      color: #dbe5f1;
+      padding: 9px 0;
+      font-size: 12px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .topbar a:hover {
+      color: var(--orange);
+    }
+
+    /* Navigation */
+
+    header {
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 18px rgba(0,0,0,.05);
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .logo-symbol {
+      width: 43px;
+      height: 43px;
+      background: var(--blue);
+      color: white;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+    }
+
+    .logo-text strong {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-size: 17px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .logo-text span {
+      color: var(--blue);
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #283951;
+      font-size: 13px;
+      font-weight: 700;
+      transition: .25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-links .nav-cta {
+      background: var(--blue);
+      color: white;
+      padding: 12px 19px;
+      border-radius: 5px;
+    }
+
+    .nav-cta:hover {
+      background: var(--navy);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: none;
+      font-size: 28px;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(5,19,40,.94) 0%, rgba(5,19,40,.75) 48%, rgba(5,19,40,.25) 100%),
+        url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 730px;
+      padding: 100px 0;
+    }
+
+    .hero .eyebrow {
+      color: #ffb56c;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: clamp(40px, 6vw, 66px);
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #e2e9f2;
+      font-size: 17px;
+      max-width: 650px;
+      margin-bottom: 32px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-note {
+      margin-top: 65px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(255,255,255,.25);
+      display: flex;
+      gap: 35px;
+      flex-wrap: wrap;
+      color: #e3eaf3;
+      font-size: 13px;
+    }
+
+    .hero-note strong {
+      color: white;
+      display: block;
+      font-size: 15px;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      border-radius: 9px;
+    }
+
+    .about-tag {
+      position: absolute;
+      right: -18px;
+      bottom: 25px;
+      background: var(--orange);
+      color: white;
+      padding: 20px 25px;
+      border-radius: 7px;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+
+    .about-content h2 {
+      font-size: clamp(30px, 4vw, 43px);
+      margin-bottom: 20px;
+      letter-spacing: -1.4px;
+    }
+
+    .about-content p {
+      margin-bottom: 16px;
+      font-size: 15px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+      margin-top: 26px;
+    }
+
+    .check-list li {
+      color: var(--heading);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--orange);
+      font-weight: 900;
+      margin-right: 9px;
+    }
+
+    /* Services */
+
+    .services-section {
+      background: var(--light);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 9px;
+      overflow: hidden;
+      box-shadow: 0 5px 25px rgba(10,35,70,.04);
+      transition: .35s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+    }
+
+    .service-body {
+      padding: 26px;
+    }
+
+    .service-icon {
+      width: 45px;
+      height: 45px;
+      display: grid;
+      place-items: center;
+      background: #eaf2ff;
+      color: var(--blue);
+      border-radius: 8px;
+      font-size: 21px;
+      margin-bottom: 17px;
+    }
+
+    .service-body h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .service-body p {
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .service-body ul {
+      list-style: none;
+    }
+
+    .service-body li {
+      font-size: 12px;
+      margin: 8px 0;
+      color: #53647a;
+    }
+
+    .service-body li::before {
+      content: "→";
+      color: var(--orange);
+      margin-right: 8px;
+      font-weight: 900;
+    }
+
+    /* Why Routego */
+
+    .why-section {
+      background: var(--navy);
+      color: white;
+    }
+
+    .why-section h2,
+    .why-section h3 {
+      color: white;
+    }
+
+    .why-section .section-heading p {
+      color: #c5d2e3;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 35px 45px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 17px;
+    }
+
+    .why-icon {
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.1);
+      display: grid;
+      place-items: center;
+      color: #ffad61;
+      font-size: 22px;
+    }
+
+    .why-item h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .why-item p {
+      color: #bdcadd;
+      font-size: 13px;
+    }
+
+    /* Industries */
+
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 17px;
+    }
+
+    .industry {
+      padding: 27px 15px;
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: white;
+      transition: .3s;
+    }
+
+    .industry:hover {
+      border-color: var(--blue);
+      background: #f5f9ff;
+      transform: translateY(-5px);
+    }
+
+    .industry span {
+      font-size: 29px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .industry h3 {
+      font-size: 14px;
+    }
+
+    /* Quote */
+
+    .quote-section {
+      background: var(--light);
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .quote-info {
+      background: var(--navy);
+      padding: 40px;
+      color: white;
+      border-radius: 9px;
+      position: sticky;
+      top: 110px;
+    }
+
+    .quote-info h2 {
+      color: white;
+      font-size: 31px;
+      margin-bottom: 18px;
+    }
+
+    .quote-info p {
+      color: #c8d5e5;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .quote-detail {
+      border-top: 1px solid rgba(255,255,255,.2);
+      padding-top: 17px;
+      margin-top: 17px;
+    }
+
+    .quote-detail small {
+      color: #a9bed7;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .quote-detail strong {
+      color: white;
+      font-size: 14px;
+    }
+
+    .quote-form {
+      background: white;
+      border-radius: 9px;
+      padding: 38px;
+      box-shadow: var(--shadow);
+    }
+
+    .quote-form h3 {
+      font-size: 24px;
+      margin-bottom: 7px;
+    }
+
+    .form-intro {
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 17px;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      display: block;
+      color: var(--heading);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 13px 14px;
+      font: inherit;
+      font-size: 13px;
+      color: var(--heading);
+      background: white;
+      outline: none;
+      transition: .2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(18,101,216,.08);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      border: 0;
+      margin-top: 5px;
+      font: inherit;
+    }
+
+    .form-note {
+      font-size: 11px;
+      margin-top: 12px;
+      color: #7a8798;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 35px;
+      align-items: stretch;
+    }
+
+    .contact-info h2 {
+      font-size: 36px;
+      margin-bottom: 17px;
+    }
+
+    .contact-info > p {
+      margin-bottom: 25px;
+      font-size: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 15px;
+      margin: 22px 0;
+    }
+
+    .contact-icon {
+      width: 43px;
+      height: 43px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      background: #eaf2ff;
+      color: var(--blue);
+      border-radius: 7px;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--heading);
+      font-size: 13px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .map-frame {
+      min-height: 430px;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+      border: 0;
+    }
+
+    /* CTA */
+
+    .cta-section {
+      background: linear-gradient(110deg, #1265d8, #09284f);
+      padding: 65px 0;
+      color: white;
+    }
+
+    .cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .cta-inner h2 {
+      color: white;
+      font-size: clamp(26px, 4vw, 37px);
+      margin-bottom: 9px;
+    }
+
+    .cta-inner p {
+      color: #d8e7fb;
+      font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #06152b;
+      color: #bac8d9;
+      padding: 70px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      padding-bottom: 45px;
+    }
+
+    .footer-logo .logo-text strong {
+      color: white;
+    }
+
+    .footer-about p {
+      margin-top: 20px;
+      font-size: 13px;
+      max-width: 300px;
+    }
+
+    footer h3 {
+      color: white;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin: 11px 0;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: var(--orange);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.12);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+      margin-top: 17px;
+    }
+
+    .social-links a {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 5px;
+      border: 1px solid rgba(255,255,255,.2);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .social-links a:hover {
+      background: var(--blue);
+    }
+
+    /* WhatsApp */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 23px;
+      bottom: 23px;
+      z-index: 999;
+      width: 57px;
+      height: 57px;
+      border-radius: 50%;
+      background: #20c767;
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 27px;
+      box-shadow: 0 6px 22px rgba(0,0,0,.2);
+      transition: .3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 1000px) {
+      .nav-links {
+        gap: 15px;
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+
+      .about-grid {
+        gap: 35px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .section {
+        padding: 75px 0;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: white;
+        padding: 12px 5% 22px;
+        box-shadow: 0 10px 18px rgba(0,0,0,.08);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li {
+        padding: 11px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links .nav-cta {
+        display: inline-block;
+      }
+
+      .hero {
+        min-height: 600px;
+      }
+
+      .about-grid,
+      .quote-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image img {
+        height: 350px;
+      }
+
+      .about-tag {
+        right: 10px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .quote-info {
+        position: static;
+      }
+
+      .map-frame,
+      .map-frame iframe {
+        min-height: 350px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .topbar-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .logo-text strong {
+        font-size: 15px;
+      }
+
+      .hero {
+        min-height: 590px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-note {
+        gap: 20px;
+      }
+
+      .services-grid,
+      .why-grid,
+      .industries-grid,
+      .form-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quote-form,
+      .quote-info {
+        padding: 25px 20px;
+      }
+
+      .about-grid {
+        gap: 30px;
+      }
+
+      .check-list {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Connecting Businesses. Moving the World.</span>
+      <span>
+        <a href="mailto:sales@routegoglobal.com">sales@routegoglobal.com</a>
+        &nbsp; | &nbsp;
+        <a href="tel:+918870367710">+91 88703 6710</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="logo" aria-label="Routego home">
+        <div class="logo-symbol">R</div>
+        <div class="logo-text">
+          <strong>ROUTEGO</strong>
+          <span>GLOBAL SHIPPING SERVICES</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Routego</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#quote" class="nav-cta">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Your Global Logistics Partner</span>
+          <h1>Your Trusted Partner in Global Freight &amp; Logistics</h1>
+          <p>
+            From local shipments to international destinations, Routego Global
+            Shipping Services delivers reliable, efficient, and cost-effective
+            logistics solutions for your business.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#quote" class="btn btn-primary">Get a Free Quote →</a>
+            <a href="#services" class="btn btn-outline">Explore Our Services</a>
+          </div>
+
+          <div class="hero-note">
+            <div><strong>Sea Freight</strong>FCL &amp; LCL Solutions</div>
+            <div><strong>Air Freight</strong>Global Air Cargo</div>
+            <div><strong>Logistics</strong>End-to-End Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=85"
+            alt="International cargo containers at a logistics facility"
+            loading="lazy">
+          <div class="about-tag">Your Cargo. Our Commitment.</div>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">About Routego</span>
+          <h2>Moving Your Business Forward, Across Every Border.</h2>
+          <p>
+            Routego Global Shipping Services is a dedicated freight forwarding
+            and logistics company committed to simplifying international trade.
+            We help businesses coordinate cargo movements with dependable
+            service, clear communication and practical logistics solutions.
+          </p>
+          <p>
+            From freight forwarding and customs clearance to transportation
+            and warehousing, our focus is to make every shipment easier to
+            manage, more efficient and aligned with your business requirements.
+          </p>
+
+          <ul class="check-list">
+            <li>Reliable Logistics Solutions</li>
+            <li>Professional Customer Support</li>
+            <li>Competitive Freight Rates</li>
+            <li>Efficient Shipment Coordination</li>
+            <li>Global Shipping Connectivity</li>
+            <li>Customer-Focused Service</li>
+          </ul>
+
+          <br>
+          <a href="#quote" class="btn btn-primary">Discuss Your Shipment →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">What We Do</span>
+          <h2>Complete Freight &amp; Logistics Solutions</h2>
+          <p>
+            A comprehensive range of shipping and logistics services designed
+            to support your business at every stage of the supply chain.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=800&q=80" alt="Cargo ship at sea" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">🚢</div>
+              <h3>Sea Freight</h3>
+              <p>Flexible ocean freight solutions for shipments of different sizes and requirements.</p>
+              <ul>
+                <li>Full Container Load (FCL)</li>
+                <li>Less than Container Load (LCL)</li>
+                <li>Import and export shipments</li>
+                <li>Cost-effective ocean transportation</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Commercial aircraft in flight" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">✈️</div>
+              <h3>Air Freight</h3>
+              <p>Efficient air cargo coordination for urgent and time-sensitive consignments.</p>
+              <ul>
+                <li>International air cargo</li>
+                <li>Express and standard freight</li>
+                <li>Import and export air shipments</li>
+                <li>Time-sensitive cargo handling</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" alt="Shipping containers at a port" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">📋</div>
+              <h3>Customs Clearance</h3>
+              <p>Documentation and coordination support to help shipments move through customs.</p>
+              <ul>
+                <li>Import customs clearance</li>
+                <li>Export customs clearance</li>
+                <li>Documentation assistance</li>
+                <li>Compliance and coordination</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" alt="Heavy goods transport truck" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">🚚</div>
+              <h3>Transportation &amp; Logistics</h3>
+              <p>Coordinated cargo movement to connect ports, warehouses and final destinations.</p>
+              <ul>
+                <li>Road transportation</li>
+                <li>Container transportation</li>
+                <li>Door-to-door delivery</li>
+                <li>Cargo movement and distribution</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=800&q=80" alt="International shipping logistics operations" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">🌐</div>
+              <h3>Import &amp; Export Services</h3>
+              <p>Practical support for businesses managing international trade and cargo movements.</p>
+              <ul>
+                <li>End-to-end shipment coordination</li>
+                <li>Shipping documentation</li>
+                <li>Import and export support</li>
+                <li>International trade logistics</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=800&q=80" alt="Warehouse storage and cargo handling" loading="lazy">
+            <div class="service-body">
+              <div class="service-icon">🏭</div>
+              <h3>Warehousing</h3>
+              <p>Storage and handling support to help organise cargo before onward distribution.</p>
+              <ul>
+                <li>Cargo storage</li>
+                <li>Inventory handling</li>
+                <li>Cargo consolidation</li>
+                <li>Distribution support</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">The Routego Advantage</span>
+          <h2>Why Choose Routego?</h2>
+          <p>
+            We focus on dependable coordination, responsive support and
+            logistics solutions that help businesses move with confidence.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon">⏱</div>
+            <div>
+              <h3>Reliable &amp; Timely Deliveries</h3>
+              <p>Shipment coordination focused on dependable movement and clear communication.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon">₹</div>
+            <div>
+              <h3>Competitive Freight Rates</h3>
+              <p>Practical freight options aligned with your cargo and budget requirements.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon">🤝</div>
+            <div>
+              <h3>Professional Logistics Support</h3>
+              <p>Responsive assistance throughout your shipment coordination process.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon">📦</div>
+            <div>
+              <h3>End-to-End Shipping Solutions</h3>
+              <p>Multiple logistics services coordinated around your business requirements.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon">◎</div>
+            <div>
+              <h3>Customer-Focused Approach</h3>
+              <p>Solutions shaped around your cargo, timelines and communication needs.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon">🌍</div>
+            <div>
+              <h3>Global Freight Connectivity</h3>
+              <p>International freight coordination to support cross-border business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section class="section" id="industries">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Industries We Serve</span>
+          <h2>Logistics for Diverse Business Sectors</h2>
+          <p>Supporting cargo requirements across a wide range of industries.</p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry"><span>🏭</span><h3>Manufacturing</h3></div>
+          <div class="industry"><span>🚗</span><h3>Automotive</h3></div>
+          <div class="industry"><span>🧵</span><h3>Textiles &amp; Garments</h3></div>
+          <div class="industry"><span>💊</span><h3>Pharmaceuticals</h3></div>
+          <div class="industry"><span>💻</span><h3>Electronics</h3></div>
+          <div class="industry"><span>⚙️</span><h3>Engineering &amp; Machinery</h3></div>
+          <div class="industry"><span>📦</span><h3>Consumer Goods</h3></div>
+          <div class="industry"><span>🛍️</span><h3>Retail &amp; E-commerce</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE FORM -->
+    <section class="section quote-section" id="quote">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Let's Move Your Cargo</span>
+          <h2>Get a Free Shipping Quote</h2>
+          <p>Share your shipment details and our team can get back to you with the next steps.</p>
+        </div>
+
+        <div class="quote-grid">
+          <div class="quote-info">
+            <span class="eyebrow" style="color:#ffb56c">Start a Conversation</span>
+            <h2>Tell Us About Your Shipment.</h2>
+            <p>
+              Whether you need sea freight, air freight, customs clearance or
+              transportation, share your requirements with our team.
+            </p>
+
+            <div class="quote-detail">
+              <small>Email Us</small>
+              <strong><a href="mailto:sales@routegoglobal.com">sales@routegoglobal.com</a></strong>
+            </div>
+
+            <div class="quote-detail">
+              <small>Call Our Team</small>
+              <strong><a href="tel:+918870367710">+91 88703 6710</a></strong>
+            </div>
+
+            <div class="quote-detail">
+              <small>Our Location</small>
+              <strong>Kanchipuram, Tamil Nadu, India</strong>
+            </div>
+          </div>
+
+          <form class="quote-form"
+                action="https://formsubmit.co/sales@routegoglobal.com"
+                method="POST">
+
+            <input type="hidden" name="_subject" value="New Shipping Quote Enquiry - Routego Global">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" value="">
+
+            <h3>Shipment Enquiry Form</h3>
+            <p class="form-intro">Fields marked * are required.</p>
+
+            <div class="form-grid">
+
+              <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input id="fullname" type="text" name="Full Name" placeholder="Your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Company Name</label>
+                <input id="company" type="text" name="Company Name" placeholder="Your company">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input id="email" type="email" name="Email" placeholder="name@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input id="phone" type="tel" name="Phone Number" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+
+              <div class="form-group">
+                <label for="shipment">Shipment Type *</label>
+                <select id="shipment" name="Shipment Type" required>
+                  <option value="">Select shipment type</option>
+                  <option>Sea Freight</option>
+                  <option>Air Freight</option>
+                  <option>Road Transport</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="direction">Import or Export *</label>
+                <select id="direction" name="Import or Export" required>
+                  <option value="">Select type</option>
+                  <option>Import</option>
+                  <option>Export</option>
+                  <option>Both</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="origin">Origin Country / City *</label>
+                <input id="origin" type="text" name="Origin" placeholder="Enter origin" required>
+              </div>
+
+              <div class="form-group">
+                <label for="destination">Destination Country / City *</label>
+                <input id="destination" type="text" name="Destination" placeholder="Enter destination" required>
+              </div>
+
+              <div class="form-group">
+                <label for="cargo">Cargo Description *</label>
+                <input id="cargo" type="text" name="Cargo Description" placeholder="Type of goods" required>
+              </div>
+
+              <div class="form-group">
+                <label for="weight">Estimated Weight</label>
+                <input id="weight" type="text" name="Estimated Weight" placeholder="e.g. 500 kg">
+              </div>
+
+              <div class="form-group full">
+                <label for="message">Additional Message</label>
+                <textarea id="message" name="Message" placeholder="Tell us more about your shipment requirements..."></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">Submit Enquiry →</button>
+            <p class="form-note">
+              Your enquiry details will be sent to Routego Global Shipping Services.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Contact Routego</span>
+          <h2>Let's Connect and Move Forward</h2>
+          <p>Contact our team to discuss your freight forwarding and logistics requirements.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>We welcome enquiries from importers, exporters and businesses looking for reliable logistics support.</p>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <strong>Email Address</strong>
+                <a href="mailto:sales@routegoglobal.com">sales@routegoglobal.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">☎</div>
+              <div>
+                <strong>Phone Number</strong>
+                <a href="tel:+918870367710">+91 88703 6710</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">⌖</div>
+              <div>
+                <strong>Office Address</strong>
+                <span>No.53, Mahavishnu Street, Gem Nagar, Kanchipuram - 631502, Tamil Nadu, India.</span>
+              </div>
+            </div>
+
+            <a class="btn btn-primary"
+               href="https://wa.me/918870367710?text=Hello%20Routego%20Global%2C%20I%20would%20like%20to%20enquire%20about%20your%20logistics%20services."
+               target="_blank" rel="noopener">
+              WhatsApp Our Team →
+            </a>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Routego Global Shipping Services office location"
+              src="https://maps.google.com/maps?q=No.53%2C%20Mahavishnu%20Street%2C%20Gem%20Nagar%2C%20Kanchipuram%20631502&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to Move Your Business Forward?</h2>
+          <p>Connect with Routego for your next freight and logistics requirement.</p>
+        </div>
+        <a href="#quote" class="btn btn-primary">Request a Free Quote →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-about">
+          <a href="#home" class="logo footer-logo">
+            <div class="logo-symbol">R</div>
+            <div class="logo-text">
+              <strong>ROUTEGO</strong>
+              <span>GLOBAL SHIPPING SERVICES</span>
+            </div>
+          </a>
+
+          <p>
+            Connecting Businesses. Moving the World. Your dedicated partner
+            for freight forwarding, international shipping and logistics solutions.
+          </p>
+
+          <div class="social-links">
+            <!-- Replace # with your actual social media profile URLs -->
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#why-us">Why Routego</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Sea Freight</a></li>
+            <li><a href="#services">Air Freight</a></li>
+            <li><a href="#services">Customs Clearance</a></li>
+            <li><a href="#services">Transportation</a></li>
+            <li><a href="#services">Import &amp; Export</a></li>
+            <li><a href="#services">Warehousing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact Information</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:sales@routegoglobal.com">sales@routegoglobal.com</a></li>
+            <li><a href="tel:+918870367710">+91 88703 6710</a></li>
+            <li>Kanchipuram, Tamil Nadu, India</li>
+          </ul>
+          <a href="#quote" class="btn btn-primary" style="margin-top:15px">Get a Quote</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Routego Global Shipping Services. All Rights Reserved.</span>
+        <span>Connecting Businesses. Moving the World.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="whatsapp-float"
+     href="https://wa.me/918870367710?text=Hello%20Routego%20Global%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat with Routego on WhatsApp">
+    ☎
+  </a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    // Close menu after clicking a navigation link
+    document.querySelectorAll('#navLinks a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    // Automatic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
